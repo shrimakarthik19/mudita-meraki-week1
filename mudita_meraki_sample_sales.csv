@@ -1,0 +1,26 @@
+date,order_id,product,fragrance,channel,quantity,unit_price,discount_amount
+2026-11-01,MM1001,10 oz Candle,Lavender,Farmers Market,2,35.00,0.00
+2026-11-01,MM1001,Wax Melts 2.5 oz,Lavender,Farmers Market,1,10.00,0.00
+2026-11-01,MM1002,6 oz Candle,Vanilla,Farmers Market,1,25.00,0.00
+2026-11-05,MM1003,10 oz Candle,Sandalwood,Online,1,35.00,5.00
+2026-11-05,MM1003,Car Freshener,Citrus,Online,2,10.00,0.00
+2026-11-08,MM1004,6 oz Candle,Lavender,Farmers Market,3,25.00,5.00
+2026-11-08,MM1004,Wax Melts 2.5 oz,Vanilla,Farmers Market,2,10.00,0.00
+2026-11-12,MM1005,10 oz Candle,Vanilla,Online,2,35.00,0.00
+2026-11-15,MM1006,10 oz Candle,Citrus,Farmers Market,1,35.00,0.00
+2026-11-15,MM1006,6 oz Candle,Citrus,Farmers Market,1,25.00,0.00
+2026-11-20,MM1007,Wax Melts 2.5 oz,Sandalwood,Online,4,10.00,5.00
+2026-11-22,MM1008,10 oz Candle,Lavender,Holiday Market,3,35.00,10.00
+2026-11-22,MM1008,Car Freshener,Vanilla,Holiday Market,2,10.00,0.00
+2026-11-28,MM1009,6 oz Candle,Sandalwood,Holiday Market,2,25.00,0.00
+2026-11-28,MM1009,Wax Melts 2.5 oz,Citrus,Holiday Market,2,10.00,0.00
+2026-12-01,MM1010,10 oz Candle,Sandalwood,Online,2,35.00,0.00
+2026-12-01,MM1010,Car Freshener,Lavender,Online,1,10.00,0.00
+2026-12-05,MM1011,10 oz Candle,Vanilla,Holiday Market,4,35.00,10.00
+2026-12-05,MM1011,6 oz Candle,Lavender,Holiday Market,2,25.00,0.00
+2026-12-05,MM1011,Wax Melts 2.5 oz,Vanilla,Holiday Market,3,10.00,5.00
+2026-12-08,MM1012,Car Freshener,Citrus,Online,3,10.00,0.00
+2026-12-10,MM1013,6 oz Candle,Vanilla,Online,2,25.00,0.00
+2026-12-10,MM1013,Wax Melts 2.5 oz,Lavender,Online,2,10.00,0.00
+2026-12-12,MM1014,10 oz Candle,Citrus,Holiday Market,2,35.00,5.00
+2026-12-12,MM1014,6 oz Candle,Sandalwood,Holiday Market,2,25.00,0.00
